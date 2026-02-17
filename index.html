@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME-SHOP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="./images/primary-img/shop-icon-128.png"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./reset.css" />
+</head>
+<body>
+    <div class="container">
+        <input type="checkbox" id="sidebarToggle" class="sidebar-toggle" hidden />
+
+         <header>
+        <nav class="navbar navbar-home">
+          <label
+            for="sidebarToggle"
+            class="navbar-slide-icon"
+            aria-label="Open menu"
+          >
+            <img
+              src="./images/primary-img/menu_24dp_000000.svg"
+              alt="menu icon"
+              class="menu"
+            />
+          </label>
+
+          <a href="./index.html" class="navbar-shop-text" aria-label="SHOP Home"
+            >SHOP</a
+          >
+
+          <a href="./cart.html" class="navbar-cart-icon" aria-label="Cart">
+            <img
+              src="./images/primary-img/shopping_cart_24dpgoo_000000.svg"
+              alt="cart icon"
+            />
+          </a>
+        </nav>
+      </header>
+
+      <aside class="sidebar" role="dialog" aria-label="Main-menu">
+    <nav class="sidebar-nav" aria-label="Main">
+      <ul>
+        <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Men's Outerwear</span>
+          </a>
+        </li>
+         <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Ladies Outerwear</span>
+          </a>
+        </li>
+         <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Men's T-Shirts</span>
+          </a>
+        </li>
+         <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Ladies T-Shirts</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+   </aside>
+
+   <label for="sidebarToggle" class="overlay" aria-hidden="true">
+
+   </label>
+   <div class="nav-listPage-container" id="menOuterwearPage-list">
+    <div class="nav-list-link">
+      <a href="./listPage/menOuterwear.html">
+        <span>Men's Outerwear</span>
+      </a>
+    </div>
+    <div class="nav-list-link">
+      <a href="./listPage/menOuterwear.html">
+        <span>Ladies Outerwear</span>
+      </a>
+    </div>
+    <div class="nav-list-link">
+      <a href="./listPage/menOuterwear.html">
+        <span>Men's T-Shirts</span>
+      </a>
+    </div>
+    <div class="nav-list-link">
+      <a href="./listPage/menOuterwear.html">
+        <span>Ladies T-Shirts</span>
+      </a>
+    </div>
+   </div>
+
+   <main>
+    <section class="hero">
+        <article class="hero-card">
+            <a href="./listPage/menOuterwear.html">
+                <img src="./images/primary-img/mens_outerwear.jpg"
+                alt="Men's Outerwear"
+                width="600"
+                height="400"
+                class="hero-img"
+                />
+            </a>
+            <div class="hero-text">Men's Outerwear</div>
+            <a href="./listPage/menOuterwear.html" class="shop-now-btn"
+              >Shop Now</a
+            >
+        </article>
+        <article class="hero-card">
+            <a href="./listPage/menOuterwear.html">
+              <img
+                src="./images/primary-img/ladies_outerwear.jpg"
+                alt="Ladies Outerwear"
+                width="600"
+                height="400"
+                class="hero-img"
+              />
+            </a>
+            <div class="hero-text">Ladies Outerwear</div>
+            <a href="./listPage/menOuterwear.html" class="shop-now-btn"
+              >Shop Now</a
+            >
+          </article>
+
+          <section class="hero-card hero-card2">
+            <section class="hero-card2">
+            
+              <article class="child-hero-card">
+                <a href="./listPage/menOuterwear.html">
+                  <img
+                    src="./images/primary-img/mens_tshirts.jpg"
+                    alt="Men's T-Shirts"
+                    width="600"
+                    height="400"
+                    class="hero-img child-hero-img"
+                  />
+                </a>
+                <div class="hero-text child-hero-text">Men's T-Shirts</div>
+                <a
+                  href="./listPage/menOuterwear.html"
+                  class="shop-now-btn child-btn"
+                  >Shop Now</a
+                >
+              </article>
+              <article class="child-hero-card">
+                <a href="./listPage/menOuterwear.html">
+                  <img
+                    src="./images/primary-img/ladies_tshirts.jpg"
+                    alt="Ladies T-Shirts"
+                    width="600"
+                    height="400"
+                    class="hero-img child-hero-img"
+                  />
+                </a>
+                <div class="hero-text child-hero-text">Ladies T-Shirts</div>
+                <a
+                  href="./listPage/menOuterwear.html"
+                  class="shop-now-btn child-btn"
+                  >Shop Now</a
+                >
+              </article>
+            </section>
+          </section>
+    </section>
+   </main>
+  <footer class="footer">
+  <p class="footer-text">
+     <a
+            href="https://polymer-library.polymer-project.org/3.0/docs/apps/"
+            target="_blank"
+            >Made by Sumanth L</a
+          >
+  </p>
+  <button class="demo-ony-btn" type="button">Demo only</button>
+</footer>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Tech Shell Full-Zip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+ 
+    <link
+      rel="icon"
+      type="image/png"
+      href="./images/primary-img/shop-icon-128.png"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./reset.css" />
+</head>
+<body>
+    <div class="container detail">
+        <header>
+             <nav class="navbar back">
+                <a class="navbar-back-icon" href="./listPage/menOuterwear.html">
+                    <img src="images/primary-img/arrow_back_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg" alt="Back"
+              class="back"/>
+
+                </a>
+
+                <a href="index.html" class="navbar-shop-text"  aria-label="SHOP Home">
+                    SHOP
+                </a>
+
+                <a href="./cart.html" class="navbar-cart-icon" aria-label="Cart">
+                    <img src="/images/primary-img/shopping_cart_24dpgoo_000000.svg" alt="cart"/>
+                </a>
+             </nav>
+        </header>
+        <div class="nav-listPage-container" id="menOuterwearPage-list">
+        <div class="nav-list-link">
+          <a href="./listPage/menOuterwear.html">
+            <span>Men's Outerwear</span>
+          </a>
+        </div>
+
+        <div class="nav-list-link">
+          <a href="./listPage/menOuterwear.html">
+            <span>Ladies Outerwear</span>
+          </a>
+        </div>
+
+        <div class="nav-list-link">
+          <a href="./listPage/menOuterwear.html">
+            <span>Men's T-Shirts</span>
+          </a>
+        </div>
+
+        <div class="nav-list-link">
+          <a href="./listPage/menOuterwear.html">
+            <span>Ladies T-Shirts</span>
+          </a>
+        </div>
+      </div>
+
+       <main class="product-container">
+        <figure class="product-img">
+            <img
+            src="./images/primary-img/menOuterwearBig.jpg"
+            alt="Men's Tech Shell Full-Zip Jacket"
+            />
+        </figure>
+
+
+        <div class="product-details-container">
+            <section class="product-info">
+                <h1 class="product-brand">Men's Tech Shell Full-Zip</h1>
+                <p class="product-price">$50.20</p>
+            </section>
+
+            <div class="product-selection-container">
+             <div class="size-selection">
+                <label for="size" class="product-size-text">Size</label>
+                <select id="size" name="size">
+                <option>XS</option>
+                <option selected>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+             </div>
+
+             <div class="quantity-selection">
+                <label for="qty">Quantity</label>
+              <select id="qty" name="quantity">
+                <option selected>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+              </select>
+             </div>
+            </div>
+
+
+            <section class="product-desc">
+                 <h2 class="product-desc-text">Description</h2>
+                  <p class="product-desc-detail">
+              A versatile full-zip that you can wear all day long and even to
+              the gym. This technical shell features moisture-wicking fabric,
+              added stretch and a hidden pocket for your smartphone or media
+              player.
+            </p>
+
+            <div class="product-desc-list">
+             <h3 class="product-list-heading">Features:</h3>
+             <ul class="product-list-ul">
+               <li>100% polyester.</li>
+                <li>Smooth, technical front with textured mesh back.</li>
+                <li>Drawstring bottom for adjustable fit.</li>
+                <li>Raglan sleeves.</li>
+                <li>
+                  Available in forest green with the white Google logo
+                  embroidered at left chest.
+                </li>
+             </ul>
+            </div>
+            </section>
+
+              <a href="#cart-popup" class="add-to-cart-btn-desktop" hidden>Add to cart</a>
+
+              <div class="cart-popup" id="cart-popup">
+                <div class="cart-popup-header">
+                     <span>Added to cart</span>
+              <a href="#" class="close-cart-icon" id="close-cart-icon">&times;</a>
+                </div>
+                 <div class="cart-popup-actions">
+              <a href="./cart.html" class="cart-popup-btn">View Cart</a>
+              <a href="./checkout.html" class="cart-popup-btn">CHECKOUT</a>
+            </div>
+              </div>
+        </div>
+
+       </main>
+ 
+
+       <footer class="footer detail">
+        <button class="add-to-cart-btn" type="button">Add to Cart</button>
+      </footer>
+
+      <footer class="footer-desktop" hidden>
+      <p class="footer-text">
+        <a
+            href="https://polymer-library.polymer-project.org/3.0/docs/apps/"
+            target="_blank"
+            >Made by Polymer</a
+          >
+      </p>
+      <button class="demo-only-btn" type="button">Demo Only</button>
+      </footer>
+
+    </div>
+
+</body>
+</html>

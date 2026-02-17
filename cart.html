@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your cart - SHOP</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+  
+    <link
+      rel="icon"
+      type="image/png"
+      href="./images/primary-img/shop-icon-128.png"
+    />
+
+    
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./reset.css" />
+</head>
+<body>
+    <div class="container cart">
+        <input type="checkbox" id="sidebarToggle" class="sidebar-toggle" hidden />
+        <header>
+            <nav class="navbar navbar-home" id="navbar-cartPage">
+                <label for="sidebarToggle" class="navbar-slide-icon"
+            aria-label="Open menu">
+                <img src="./images/primary-img/menu_24dp_000000.svg"alt="menu icon"
+              class="menu"/>
+                </label>
+                <a
+            href="./index.html"
+            class="navbar-shop-text"
+            id="cart-shop-text"
+            aria-label="SHOP Home"
+            >SHOP</a>
+            <a href="./cart.html" class="navbar-cart-icon" aria-label="Cart">
+            <img
+              src="./images/primary-img/shopping_cart_24dpgoo_000000.svg"
+              alt="cart icon"
+              class="cart-img"
+            />
+          </a>
+            </nav>
+        </header>
+         <aside class="sidebar" role="dialog" aria-label="Main-menu">
+    <nav class="sidebar-nav" aria-label="Main">
+      <ul>
+        <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Men's Outerwear</span>
+          </a>
+        </li>
+         <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Ladies Outerwear</span>
+          </a>
+        </li>
+         <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Men's T-Shirts</span>
+          </a>
+        </li>
+         <li>
+          <a href="./listPage/menOuterwear.html">
+            <span>Ladies T-Shirts</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+   </aside>
+
+   <label for="sidebarToggle" class="overlay" aria-hidden="true"></label>
+
+   <div class="cart-heading">
+    <div class="cart-info">Your Cart</div>
+        <div class="cart-items">(1 item)</div>
+   </div>
+   <div class="cart-billing-product">
+   <div class="product-img">
+   <img src="images/item-images/img1.jpg"alt="Product Image"
+            class="product-cart-img"
+          />
+   </div>
+   <div class="added-product-details">
+     <div class="product-name-icon">
+        <div class="product-name">Men's Tech Shell Full-Zip</div>
+        <div class="close-icon">
+              <img
+                src="./images/primary-img/new-close_18dp_757575;_FILL0_wght400_GRAD0_opsz20.svg"
+              />
+            </div>
+     </div>
+
+     <div class="product-quantity-details">
+      <div class="product-quantity">
+         <label for="qty" class="product-qty-text">Qty:</label>
+              <select id="qty" name="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option selected>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+                <option>11</option>
+                <option>12</option>
+              </select>
+      </div>
+
+      <div class="size-details">
+              <div class="product-size-text">Size:</div>
+              <div class="product-size">M</div>
+            </div>
+
+             <div class="product-price">$50.20</div>
+
+              <div id="close-icon-desktop">
+              <img
+                src="./images/primary-img/again-close_24dp_757575_FILL0_wght400_GRAD0_opsz24.svg"
+              />
+            </div>
+     </div>
+   </div>
+   </div>
+   
+    <div class="checkout-container">
+        
+        <div class="added-total">
+          <div class="added-total-txt">Total:</div>
+          <div class="added-total-price">$200.80</div>
+        </div>
+        <button class="add-to-cart-btn-desktop">
+          <a href="./checkout.html" class="navbar-cart-icon" aria-label="Cart"
+            >Checkout</a
+          >
+        </button>
+    </div>
+     <footer class="footer detail">
+        <button class="add-to-cart-btn" type="button">
+          <a href="./checkout.html" class="navbar-cart-icon" aria-label="Cart"
+            >Checkout</a
+          >
+        </button>
+      </footer>
+    </div>
+</body>
+</html>
